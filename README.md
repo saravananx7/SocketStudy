@@ -117,14 +117,21 @@ while True:
 
 client.close()
 
+
 ```
 
-##output:
+##Output:
 
 server:
+
+
 <img width="260" height="98" alt="image" src="https://github.com/user-attachments/assets/1ac1ed8d-4a1f-4ec7-927b-e1c3ea879b41" />
 
+
+
 client:
+
+
 <img width="281" height="136" alt="image" src="https://github.com/user-attachments/assets/dd10f191-00b2-4af2-a42a-0cdd4fe96dd7" />
 
 
